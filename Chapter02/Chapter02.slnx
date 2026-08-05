@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Variables/Variables.csproj" />
+  <Project Path="Vocabulary/Vocabulary.csproj" />
+</Solution>
