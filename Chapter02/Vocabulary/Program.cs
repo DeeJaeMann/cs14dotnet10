@@ -31,3 +31,5 @@ foreach (AssemblyName name in myApp.GetReferencedAssemblies())
         arg1: methodCount,
         arg2: name.Name);
 }
+
+WriteLine($"Computer named {Env.MachineName} says \"No.\"");
